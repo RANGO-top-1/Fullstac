@@ -1,0 +1,13 @@
+* {
+        margin: 0;
+}
+
+.card {
+    background-color: white;
+    padding: 1.6em 2.5em;
+    border-radius: 1.2em;
+    &-head {
+        font-weight: 700;
+        font-size: 1.5em;
+    }
+}
